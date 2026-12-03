@@ -1,4 +1,4 @@
-# Custom Callout Extension For Quarto <img src="https://github.com/user-attachments/assets/7edadf64-a304-436c-b54f-2f76def14c14" align ="right" alt="" width ="150"/>
+# Custom Callout Extension For Quarto <picture><source media="(prefers-color-scheme: dark)" srcset="docs/custom-callout-animated-logo-dark.svg"><img src="docs/custom-callout-animated-logo.svg" align ="right" alt="" width ="150"/></picture>
 
 The `{quarto-custom-callout}` extension provides a YAML interface to configure a 
 Quarto Callout with custom values such as its title, icon, icon symbol, color,

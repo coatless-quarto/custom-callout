@@ -7,8 +7,13 @@ website:
   repo-url: https://github.com/coatless-quarto/custom-callout/
   repo-actions: [edit, issue]
   sidebar:
-    logo: "https://github.com/user-attachments/assets/7edadf64-a304-436c-b54f-2f76def14c14"
-    logo-alt: "A hexagon logo for the custom-callout extension."
+    logo:
+      light:
+        path: "custom-callout-animated-logo.svg"
+        alt: "A hexagon logo for the custom-callout extension."
+      dark:
+        path: "custom-callout-animated-logo-dark.svg"
+        alt: "A hexagon logo for the custom-callout extension."
     style: "floating"
     search: true
     tools:
